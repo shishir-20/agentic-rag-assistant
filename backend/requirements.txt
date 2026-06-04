@@ -1,0 +1,16 @@
+langchain    #LLM WORKFLOW
+langgraph   #AGENT WORKFLOW
+chromadb
+sentence-transformers
+pymupdf
+python-docx
+streamlit
+ollama
+langchain-chroma
+langchain-huggingface
+langchain-text-splitters
+langchain-ollama
+rank-bm25
+fastapi
+uvicorn
+python-multipart

@@ -1,0 +1,35 @@
+.app-shell {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background: var(--bg-base);
+  background-image:
+    radial-gradient(ellipse 600px 500px at -10% 0%, rgba(109,40,217,0.1) 0%, transparent 70%),
+    radial-gradient(ellipse 400px 300px at 110% 100%, rgba(168,85,247,0.07) 0%, transparent 70%);
+  transition: background var(--transition-slow);
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100vh;
+  overflow: hidden;
+  transition: margin-left var(--transition-slow);
+}
+
+/* Sidebar closed state */
+.app-shell.sidebar-closed .sidebar {
+  transform: translateX(-100%);
+  width: 0;
+  min-width: 0;
+  padding: 0;
+  border: none;
+}
+
+@media (max-width: 768px) {
+  .sidebar { position: fixed; z-index: 100; height: 100vh; }
+  .app-shell.sidebar-closed .sidebar { transform: translateX(-110%); }
+}
